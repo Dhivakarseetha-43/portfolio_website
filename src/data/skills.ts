@@ -9,7 +9,7 @@ export const skills: Skill[] = [
   { id: "python", name: "Python", category: "Programming Languages", level: 80, icon: "Code2" },
   { id: "cpp", name: "C++", category: "Programming Languages", level: 70, icon: "Code2" },
   { id: "c", name: "C", category: "Programming Languages", level: 70, icon: "Code2" },
-  { id: "java", name: "Java (Basics)", category: "Programming Languages", level: 55, icon: "Coffee" },
+  { id: "java", name: "Java (Basics)", category: "Programming Languages", level: 60, icon: "Coffee" },
 
   // Frontend
   { id: "html", name: "HTML", category: "Frontend", level: 85, icon: "FileCode" },
